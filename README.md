@@ -1,51 +1,61 @@
 # LedgerIQ — Financial Audit & Anomaly Detection Platform
 
-LedgerIQ is a Python and Streamlit-based financial audit demonstration platform designed to identify potential anomalies, transaction risks, and financial control exceptions.
+LedgerIQ is a Streamlit-based financial audit and anomaly detection demonstration platform. It combines rule-based audit checks, machine learning-based anomaly detection, and a trained transaction-risk model to identify unusual financial records for further investigation.
 
-It combines rule-based audit checks, machine learning techniques, and interactive dashboards to support financial record reviews.
+## Modules Included
 
-## Modules
-
-1. **Expense Audit** — Rule-based checks, Isolation Forest anomaly detection, combined audit reports, and investigation queues.
-2. **Fraud Detection** — Random Forest-based transaction risk scoring, risk grouping, and investigation workflows.
-3. **Invoice Audit** — Duplicate invoice detection, tax and total mismatches, missing purchase orders, invalid amounts, and overdue invoices.
-4. **General Ledger Audit** — Duplicate journal entries, debit-credit validation, missing references, and unbalanced journals.
-5. **Vendor / Procurement Audit** — Duplicate tax IDs, shared bank accounts, vendor onboarding checks, and purchase-order validation.
-6. **Payment Audit** — Duplicate payment references, invalid amounts, missing references, and payment status checks.
-7. **Payroll Audit** — Duplicate employee-period records, salary validation, overtime checks, and payroll inconsistencies.
+1. **Expense Audit** — Rule-based checks, Isolation Forest anomaly detection, combined audit reports and investigation queue.
+2. **Fraud Detection** — Trained Random Forest model, transaction scoring, risk grouping and CSV upload.
+3. **Invoice Audit** — Duplicate invoice numbers, tax and total mismatches, missing purchase orders and payment irregularities.
+4. **General Ledger Audit** — Duplicate journal entries, debit-credit validation, missing references and unbalanced journals.
+5. **Vendor / Procurement Audit** — Duplicate tax IDs, shared bank accounts, vendor onboarding and purchase-order checks.
+6. **Payment Audit** — Duplicate payment references, invalid amounts, missing references and payment-status checks.
+7. **Payroll Audit** — Duplicate employee-period records, gross/net validation, overtime checks and shared bank-account detection.
+8. **Audit History** — Stores audit execution history using SQLite.
 
 ## Technology Stack
 
-- **Programming Language:** Python
-- **Data Processing:** Pandas, NumPy
-- **Machine Learning:** Scikit-learn
-- **Database:** SQLite
-- **Dashboard:** Streamlit
-## Download Trained Fraud Detection Model
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- Streamlit
+- Plotly
+- SQLite
+- Joblib
 
-The trained Random Forest model is available separately because of GitHub's file-size limit.
+## Installation (Windows)
 
-[Download fraud_detection_model.pkl (103 MB)](https://github.com/adityadeshwa/LedgerIQ/releases/download/v1.0.0/fraud_detection_model.pkl)
-
-After downloading, place the file inside the project's `models` folder.
-
-Expected location:
-
-```text
-LedgerIQ/
-└── models/
-    └── fraud_detection_model.pkl
-```
-
-## Installation and Run
+### 1. Clone the Repository
 
 ```powershell
 git clone https://github.com/adityadeshwa/LedgerIQ.git
 cd LedgerIQ
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-streamlit run app.py
 ```
 
-Download the model before using the Fraud Detection module.
+### 2. Create a Virtual Environment
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+### 3. Install Dependencies
+
+```powershell
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+If PowerShell blocks virtual environment activation, use:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+## Download the Fraud Detection Model
+
+The trained model is distributed separately because of GitHub's regular file-size limit.
+
+Download:
+
+[LedgerIQ Fraud Detection Model — v1
