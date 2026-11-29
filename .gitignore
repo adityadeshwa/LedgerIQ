@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Local databases
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Sensitive or raw datasets
+data/kaggle_fraud/
+data/private/
+*.env
+
+# Python cache and test artifacts
+.pytest_cache/
+.coverage
+# Generated audit reports
+reports/*.csv
+
+# Local database
+database/
+
+# Large trained model
+models/*.pkl
+
+# Temporarily exclude datasets and generated reports
+data/*.csv
+reports/
