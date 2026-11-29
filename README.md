@@ -1,3 +1,7 @@
+## 🚀 Live Demo
+
+**[Open LedgerIQ Application](https://ledgeriq-2msrshkmsdmps2kbw64acn.streamlit.app/)**
+
 # LedgerIQ — Financial Audit & Anomaly Detection Platform
 
 LedgerIQ is a Streamlit-based financial audit and anomaly detection demonstration platform. It combines rule-based audit checks, machine learning-based anomaly detection, and a trained transaction-risk model to identify unusual financial records for further investigation.
